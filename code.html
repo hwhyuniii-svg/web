@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Сияющий Коллектив | Расширение возможностей сообщества</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-variant": "#fce7f3", // More pink pastel
+              "tertiary": "#9d174d",
+              "tertiary-dim": "#831843",
+              "tertiary-fixed-dim": "#fbcfe8",
+              "surface-dim": "#fdf2f8",
+              "surface-container": "#fff1f2",
+              "inverse-on-surface": "#9d174d",
+              "primary-container": "#fce7f3", // Pink accent
+              "error": "#ac3434",
+              "on-tertiary-fixed-variant": "#714e58",
+              "tertiary-container": "#ffd1dc",
+              "inverse-primary": "#fbcfe8",
+              "on-primary-container": "#831843",
+              "on-background": "#312e81",
+              "surface-container-highest": "#fbcfe8",
+              "primary": "#db2777", // Pink primary
+              "background": "#fffafb", // Subtle pink background
+              "on-surface-variant": "#701a75",
+              "on-primary": "#ffffff",
+              "primary-fixed-dim": "#fbcfe8",
+              "primary-fixed": "#fce7f3",
+              "on-secondary-container": "#863655",
+              "on-primary-fixed-variant": "#9d174d",
+              "on-surface": "#4c0519",
+              "on-primary-fixed": "#500724",
+              "on-tertiary": "#fff7f7",
+              "on-tertiary-container": "#66454e",
+              "surface-tint": "#db2777",
+              "on-error": "#fff7f6",
+              "on-secondary-fixed": "#6f2342",
+              "inverse-surface": "#310014",
+              "secondary": "#9d174d",
+              "surface-bright": "#fffafb",
+              "on-secondary-fixed-variant": "#923f5f",
+              "surface-container-high": "#fce7f3",
+              "surface-container-lowest": "#ffffff",
+              "on-error-container": "#65000b",
+              "surface-container-low": "#fff5f7",
+              "outline": "#be185d",
+              "primary-dim": "#be185d",
+              "error-container": "#f56965",
+              "outline-variant": "#f472b6",
+              "error-dim": "#70030f",
+              "tertiary-fixed": "#ffd1dc",
+              "surface": "#fffafb",
+              "on-secondary": "#fff7f7",
+              "secondary-container": "#fce7f3",
+              "on-tertiary-fixed": "#52333c",
+              "secondary-fixed": "#ffd9e2",
+              "secondary-dim": "#883756",
+              "secondary-fixed-dim": "#ffc5d5"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-transition {
+            background: linear-gradient(180deg, var(--tw-gradient-from), var(--tw-gradient-to));
+        }
+        .glass-nav {
+            backdrop-filter: blur(24px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-[0px_20px_40px_rgba(219,39,119,0.06)]">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-primary tracking-tighter font-headline">
+                Сияющий Коллектив
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-headline font-semibold text-sm tracking-tight">
+<a class="text-primary border-b-2 border-primary/30 pb-1 hover:scale-105 transition-transform duration-300" href="#">Главная</a>
+<a class="text-slate-600 hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="#">Миссии</a>
+<a class="text-slate-600 hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="#">Стать волонтером</a>
+<a class="text-slate-600 hover:text-primary transition-colors hover:scale-105 transition-transform duration-300" href="#">Контакты</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-headline font-semibold text-sm hover:scale-105 active:scale-95 transition-all shadow-lg">
+                Присоединиться
+            </button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative px-8 py-20 md:py-32 overflow-hidden">
+<div class="absolute inset-0 -z-10 bg-gradient-to-br from-primary-container/40 to-surface-container-lowest"></div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary-container text-on-secondary-container font-headline text-sm font-bold">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">favorite</span>
+                        СООБЩЕСТВО ПРЕЖДЕ ВСЕГО
+                    </div>
+<h1 class="text-5xl md:text-7xl font-extrabold font-headline leading-[1.1] tracking-tighter text-on-surface">
+                        Помогите вашему <span class="text-primary italic">сообществу</span> расцвести.
+                    </h1>
+<p class="text-lg md:text-xl text-on-surface-variant leading-relaxed max-w-xl">
+                        Присоединяйтесь к коллективу сияющих сердец, стремящихся к реальным переменам. Мы верим в силу общих усилий и красоту локальных преобразований.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-headline font-bold text-lg shadow-xl hover:scale-105 active:scale-95 transition-all">
+                            Начать волонтерство
+                        </button>
+<button class="bg-surface-container-highest text-primary px-8 py-4 rounded-full font-headline font-bold text-lg hover:bg-surface-container-high transition-colors">
+                            Наша история
+                        </button>
+</div>
+</div>
+<!-- Impact Float Component -->
+<div class="relative">
+<div class="rounded-xl overflow-hidden aspect-[4/5] shadow-2xl rotate-2">
+<img alt="Волонтер улыбается" class="w-full h-full object-cover" data-alt="A joyful diverse group of volunteers in matching soft blue shirts planting a community garden during a bright sunny morning" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv9DT0VLf9oyA-QMjel0TqObDPNxwVovBrQFYIt4eoVAUirEcVTsl6SH35XFRTY34iRbYaZSd8q8L-NQuoe0-xlcbLaRMmyQ0U5hQrGAhCWaDb6zD8tMJuMWeEaO7_pMF6VV3HEc5SUtxeArGlKdKUqY7qauQUtQmmgvFQuRWTXRWX0AzQfH0WA8t5Z3qzNICIH0-TwjTBps3kWdEjmS1uDvnuk6urJNEPabUK8HENPB_wg3bALHgkM-gQnjgqEgqI5AOZutouRtec"/>
+</div>
+<div class="absolute -bottom-10 -left-10 bg-surface-container-lowest p-8 rounded-lg shadow-2xl max-w-xs -rotate-3">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">groups</span>
+</div>
+<div>
+<div class="text-2xl font-bold font-headline text-primary">2.4k+</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest">Активных участников</div>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant leading-snug">
+                            "Участие в Коллективе изменило то, как я вижу своих соседей. Теперь мы — одна семья."
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Missions Bento Grid -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<h2 class="text-4xl font-extrabold font-headline mb-4">Миссии в действии</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">Узнайте, где ваши руки и сердце нужнее всего. Каждая миссия — это шаг к светлому будущему.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">
+                        Посмотреть все миссии <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Featured Card -->
+<div class="md:col-span-2 bg-surface-container-lowest p-10 rounded-xl shadow-sm border border-primary/10 flex flex-col justify-between group overflow-hidden relative">
+<div class="relative z-10">
+<span class="text-secondary font-bold uppercase tracking-widest text-xs mb-4 block">Экология</span>
+<h3 class="text-3xl font-bold font-headline mb-4 group-hover:text-primary transition-colors">Городское озеленение</h3>
+<p class="text-on-surface-variant mb-8 max-w-md">Присоединяйтесь к нам, чтобы посадить более 500 местных деревьев в центре города, создавая уют и восстанавливая природу.</p>
+</div>
+<div class="flex items-center gap-6 relative z-10">
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-white bg-pink-100"></div>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-pink-200"></div>
+<div class="w-10 h-10 rounded-full border-2 border-white bg-pink-300"></div>
+</div>
+<span class="text-sm font-semibold text-on-surface-variant">Осталось 12 мест</span>
+</div>
+<img class="absolute right-0 top-0 h-full w-1/3 object-cover opacity-10 group-hover:opacity-20 transition-opacity" data-alt="lush green city park with rows of newly planted saplings and soft sunlight filtering through leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDyKr0GFUl02mzPkFgQojl0UnyJSlmUwWPSOsJCLYAHV1e8vZiZ9-j7GXTyUosaJ0v3OvxzE0etrmRxwC-cBuVA-jMhNdZA3dTMlo_IzTzKmgPegTlyMx_hFWs-xhOw2jnrBdRCobM5HCJkCnUcqBm0DR3OGEN6M-B-D7tOKVZk93TnjFjsgn5XeGaXc6ZKjsyANlDpqKXe_ODmQoQJVTmKnr7TJ-dgTTvXYzUqIPR1fanB0tMd-rxq3L9zIgEokyyO2uFMmV7n7fo"/>
+</div>
+<!-- Small Card (Pink Accent) -->
+<div class="bg-secondary-container p-10 rounded-xl flex flex-col items-center text-center justify-center border border-primary/10">
+<span class="material-symbols-outlined text-5xl text-primary mb-6" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<h3 class="text-2xl font-bold font-headline mb-2 text-on-secondary-container">Кухня выходного дня</h3>
+<p class="text-on-secondary-container/80 text-sm">Предоставление горячих, вкусных обедов тем, кто нуждается в поддержке.</p>
+<button class="mt-8 bg-white text-primary px-6 py-2 rounded-full font-bold text-sm shadow-md hover:bg-primary hover:text-white transition-all">Участвовать</button>
+</div>
+<!-- Small Card -->
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-sm border border-primary/10 md:translate-y-8">
+<div class="w-12 h-12 bg-primary-container/50 rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">school</span>
+</div>
+<h3 class="text-xl font-bold font-headline mb-2">Наставничество</h3>
+<p class="text-on-surface-variant text-sm mb-6">Направление нового поколения через искусство, технологии и общие истории.</p>
+<div class="h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[75%]"></div>
+</div>
+<div class="mt-2 text-[10px] uppercase font-bold text-on-surface-variant flex justify-between">
+<span>Прогресс</span>
+<span>75% Собрано</span>
+</div>
+</div>
+<!-- Small Card -->
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-sm border border-primary/10 md:translate-y-8">
+<div class="w-12 h-12 bg-secondary-container/50 rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">pets</span>
+</div>
+<h3 class="text-xl font-bold font-headline mb-2">Лапы и Мир</h3>
+<p class="text-on-surface-variant text-sm mb-6">Проведение времени с животными в приютах для улучшения их самочувствия.</p>
+<button class="text-primary font-bold text-sm flex items-center gap-2">Подробнее <span class="material-symbols-outlined text-sm">chevron_right</span></button>
+</div>
+<!-- Small Card -->
+<div class="bg-primary p-10 rounded-xl text-on-primary md:translate-y-8 shadow-lg">
+<h3 class="text-2xl font-bold font-headline mb-4">Начните свое</h3>
+<p class="text-on-primary/80 text-sm mb-8">Есть видение развития вашего сообщества? Мы предоставим инструменты и команду для его реализации.</p>
+<span class="material-symbols-outlined text-4xl">add_circle</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming Charity Events -->
+<section class="py-32 px-8 max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-4xl font-extrabold font-headline mb-4 text-on-surface">Ближайшие встречи</h2>
+<div class="h-1.5 w-24 bg-primary/40 mx-auto rounded-full"></div>
+</div>
+<div class="space-y-4">
+<!-- Event Row 1 -->
+<div class="group flex flex-col md:flex-row items-center gap-8 p-6 bg-surface-container-lowest rounded-lg border-l-8 border-primary hover:shadow-xl transition-all">
+<div class="text-center min-w-[100px]">
+<div class="text-3xl font-black font-headline text-primary">12</div>
+<div class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">ОКТ 2024</div>
+</div>
+<div class="flex-grow">
+<h4 class="text-xl font-bold font-headline mb-1 group-hover:text-primary transition-colors">Ежегодная уборка пляжа</h4>
+<p class="text-on-surface-variant text-sm">Приморский парк • 09:00 - 14:00</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex -space-x-2">
+<img alt="Участник" class="w-8 h-8 rounded-full border-2 border-white" data-alt="close up headshot of a smiling volunteer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkDvl-mPKETkkcdEa6u1bR78_M2o55wJKUthForsNFuTugjokYvmKl27xqvK1tqAOHWWfTmbYf0KTuPQzZ-RSam8dpGwd8tW9wTtxnM0AtH175xk3x7HNzu6UjKfSpCrN2qxZockwMp5e7CLGPcwJYg7QFMaGi398nqihxat-IQS7ngM-tQbqqVM0NlCQQDaKFxEaGWYIDqk2iqb_6VGFxOeSKX183Uild8zVr_aX6U2DXZXOX1WcR86Ay7tX1DhIBh1wmnqLEI0F_"/>
+<img alt="Участник" class="w-8 h-8 rounded-full border-2 border-white" data-alt="portrait of a young man smiling warmly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgEUXjdtY-7WhE0K_A_Hl_wY_tcL-GvjE33gytTXd35otIegEyaQwM_UvkUv8Eg_B71hm_V4fAgF2De807MzuZXGB1gI6bOf_JbZxHr5PUFzUMkBfnEvXD_1jqZI-N5dEcRQLF2yUq-0HTgKUI2L_WPgertBFDXdSLNYkrHVDdm7BirW_X5TotWMV_RmJa2_R1yU1EtLZ2adFuKHs2BP6ubDNLfs790iNWI0z0t0VpTxiJlskSjO7TsfgNLxT1-hxTyLJOkTRLHPe4"/>
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-[10px] font-bold text-primary">+42</div>
+</div>
+<button class="bg-primary-container text-primary px-6 py-2 rounded-full text-sm font-bold hover:bg-primary hover:text-white transition-all">Участвовать</button>
+</div>
+</div>
+<!-- Event Row 2 -->
+<div class="group flex flex-col md:flex-row items-center gap-8 p-6 bg-surface-container-lowest rounded-lg border-l-8 border-secondary hover:shadow-xl transition-all">
+<div class="text-center min-w-[100px]">
+<div class="text-3xl font-black font-headline text-secondary">15</div>
+<div class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">ОКТ 2024</div>
+</div>
+<div class="flex-grow">
+<h4 class="text-xl font-bold font-headline mb-1 group-hover:text-secondary transition-colors">Семинар по цифровой грамотности</h4>
+<p class="text-on-surface-variant text-sm">Общественный Тех-Хаб • 16:00 - 19:00</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex -space-x-2">
+<img alt="Участник" class="w-8 h-8 rounded-full border-2 border-white" data-alt="friendly woman looking at camera with a soft smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpp1NqUPe2aL7YuKYsT-T8LlkyUzekQfLvdFpp4r4V_K6UwhLeddeBkTwH0LEV0UlRZB9HGX076DgG5yClIsujASNCLPwtrwicgNtvbKsi5LcBsw-Cr10Sw2p65oGBozCgKyTY9eI36GErlXifSiFfspCf9JG3ZjpV-jXZJJFCvnsD5iFZTM-nN9Qosh2IOLHdnAd5henGklxWP7qlWhJZUZKr_2kqlCcfsy8J6-eMKQd-Z8sgpUtMvT8nDsuM0j82H6jzcc9H0BJq"/>
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-[10px] font-bold text-secondary">+15</div>
+</div>
+<button class="bg-secondary-container text-secondary px-6 py-2 rounded-full text-sm font-bold hover:bg-secondary hover:text-white transition-all">Участвовать</button>
+</div>
+</div>
+<!-- Event Row 3 -->
+<div class="group flex flex-col md:flex-row items-center gap-8 p-6 bg-surface-container-lowest rounded-lg border-l-8 border-pink-400 hover:shadow-xl transition-all">
+<div class="text-center min-w-[100px]">
+<div class="text-3xl font-black font-headline text-pink-500">22</div>
+<div class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">ОКТ 2024</div>
+</div>
+<div class="flex-grow">
+<h4 class="text-xl font-bold font-headline mb-1 group-hover:text-pink-500 transition-colors">Встреча добрых сердец</h4>
+<p class="text-on-surface-variant text-sm">Панорамный лофт • 19:00 - 22:00</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-xs font-bold text-error bg-error-container/20 px-3 py-1 rounded-full">НЕТ МЕСТ</span>
+<button class="bg-slate-100 text-slate-400 px-6 py-2 rounded-full text-sm font-bold cursor-not-allowed">Лист ожидания</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+<section class="py-24 px-8">
+<div class="max-w-5xl mx-auto bg-primary rounded-xl overflow-hidden shadow-2xl relative">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-white/30 to-transparent"></div>
+<div class="relative z-10 p-12 md:p-20 text-center">
+<h2 class="text-4xl md:text-5xl font-extrabold font-headline text-on-primary mb-6">Будьте в курсе событий</h2>
+<p class="text-on-primary/80 text-lg mb-10 max-w-2xl mx-auto">Получайте еженедельные обновления миссий, вдохновляющие истории и ранний доступ к общественным мероприятиям.</p>
+<form class="flex flex-col md:flex-row gap-4 max-w-lg mx-auto">
+<input class="flex-grow bg-white/10 border-white/20 text-white placeholder:text-white/60 rounded-full px-8 py-4 focus:ring-2 focus:ring-white transition-all text-lg" placeholder="Введите ваш email" type="email"/>
+<button class="bg-white text-primary px-8 py-4 rounded-full font-bold text-lg hover:scale-105 active:scale-95 transition-all shadow-lg">Подписаться</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-20 bg-primary-container/20 tonal-transition from-primary-container/20 to-white">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-7xl mx-auto text-center md:text-left">
+<div class="space-y-6">
+<div class="text-xl font-bold text-primary font-headline">Сияющий Коллектив</div>
+<p class="text-slate-500 font-body text-sm leading-relaxed">
+                    Создаем гобелен доброты и коллективного воздействия, район за районом.
+                </p>
+<div class="flex justify-center md:justify-start gap-4">
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">chat</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-6 font-headline">Быстрые ссылки</h5>
+<ul class="space-y-4 text-sm font-body">
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Главная</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Миссии</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Стать волонтером</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Контакты</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-6 font-headline">Поддержка</h5>
+<ul class="space-y-4 text-sm font-body">
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Политика конфиденциальности</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Условия использования</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Часто задаваемые вопросы</a></li>
+<li><a class="text-slate-500 hover:text-primary transition-colors" href="#">Помощь</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-primary mb-6 font-headline">Контакты</h5>
+<ul class="space-y-4 text-sm font-body text-slate-500">
+<li class="flex items-center justify-center md:justify-start gap-3">
+<span class="material-symbols-outlined text-sm text-primary">mail</span>
+                        hello@radiantcollective.org
+                    </li>
+<li class="flex items-center justify-center md:justify-start gap-3">
+<span class="material-symbols-outlined text-sm text-primary">call</span>
+                        +1 (555) 890-4422
+                    </li>
+<li class="flex items-start justify-center md:justify-start gap-3">
+<span class="material-symbols-outlined text-sm text-primary">pin_drop</span>
+                        ул. Гармонии, 123,<br/>Спрингфилд, Орегон 97477
+                    </li>
+</ul>
+</div>
+</div>
+<div class="border-t border-primary/10 py-8 px-12 max-w-7xl mx-auto text-center">
+<p class="text-slate-500 font-body text-sm">© 2024 Волонтерский клуб Сияющий Коллектив. Сделано с любовью.</p>
+</div>
+</footer>
+</body></html>
